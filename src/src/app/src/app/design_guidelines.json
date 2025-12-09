@@ -1,0 +1,140 @@
+{
+  "identity": {
+    "name": "Operation Strix: The Game",
+    "metaphor": "The Living Dossier",
+    "vibe": "1960s European Spy Thriller meets Wholesome Anime Chaos",
+    "principles": [
+      "Fusion: Elegant Serif (Academy) + Typewriter Mono (Spy) + Pop Art (Anya)",
+      "Emotion: Tension vs. Warmth. Switch styles based on context.",
+      "Content: Every screen is a 'Mission' or a 'Family Moment'.",
+      "Contrast: Matte Paper textures vs. Glossy Spy Gadgets."
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display, serif",
+      "weight": "font-black",
+      "usage": "Mission Titles, Character Names, Dramatic Reveals",
+      "tailwind": "font-serif tracking-tight"
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "usage": "General UI, Descriptions",
+      "tailwind": "font-sans leading-relaxed"
+    },
+    "data": {
+      "family": "Space Mono, monospace",
+      "usage": "Stats, Mission Details, Code Names",
+      "tailwind": "font-mono text-xs tracking-widest uppercase"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Twilight Green",
+        "hex": "#4A6C6F",
+        "tailwind": "bg-[#4A6C6F] text-white",
+        "usage": "Loid's Theme, Primary Actions, Safe Areas"
+      },
+      "secondary": {
+        "name": "Thorn Red",
+        "hex": "#9E2A2B",
+        "tailwind": "bg-[#9E2A2B] text-white",
+        "usage": "Yor's Theme, Combat, Danger, Alerts"
+      },
+      "accent": {
+        "name": "Peanut Pink",
+        "hex": "#F4ACB7",
+        "tailwind": "bg-[#F4ACB7] text-[#1A1C23]",
+        "usage": "Anya's Theme, Hints, Fun Interactions, Success"
+      },
+      "background": {
+        "light": "#F5F1E6",
+        "dark": "#1A1C23",
+        "paper": "#F0EAD6"
+      },
+      "neutral": {
+        "ink": "#1A1C23",
+        "pencil": "#4A4A4A"
+      }
+    },
+    "gradients": {
+      "spy_overlay": "bg-gradient-to-b from-[#1A1C23]/90 to-[#1A1C23]/60",
+      "golden_hour": "bg-gradient-to-r from-[#FFD700] to-[#FFA500]"
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "paper": "url('https://www.transparenttextures.com/patterns/cream-paper.png')",
+      "noise": "url('https://www.transparenttextures.com/patterns/stardust.png')"
+    },
+    "borders": {
+      "dossier": "border-2 border-[#1A1C23] rounded-sm",
+      "tech": "border border-[#4A6C6F]/50 bg-[#4A6C6F]/10 backdrop-blur-md"
+    },
+    "shadows": {
+      "hard": "shadow-[4px_4px_0px_0px_rgba(26,28,35,1)]",
+      "soft": "shadow-lg shadow-[#4A6C6F]/20"
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "mode": "The Tetris Grid",
+      "grid": "grid-cols-1 md:grid-cols-12 gap-4 p-4 md:p-8",
+      "hero": "col-span-full md:col-span-8 row-span-2 min-h-[60vh] relative overflow-hidden rounded-lg border-2 border-black",
+      "sidebar": "col-span-full md:col-span-4 flex flex-col gap-4"
+    },
+    "mission_dashboard": {
+      "mode": "The Control Room",
+      "grid": "grid-cols-1 md:grid-cols-4 gap-4 h-screen p-4 bg-[#1A1C23] text-white",
+      "map": "col-span-full md:col-span-3 row-span-2 bg-[#0F1115] rounded-lg border border-[#4A6C6F]/30 relative",
+      "intel": "col-span-1 bg-[#1A1C23] border-l border-[#4A6C6F]/30 p-4"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "px-8 py-3 bg-[#1A1C23] text-[#F5F1E6] font-black uppercase tracking-widest hover:bg-[#9E2A2B] transition-colors duration-200 shadow-[4px_4px_0px_0px_#F4ACB7]",
+      "secondary": "px-6 py-2 border-2 border-[#1A1C23] text-[#1A1C23] font-bold hover:bg-[#1A1C23] hover:text-white transition-all"
+    },
+    "cards": {
+      "dossier": "bg-[#F0EAD6] p-6 border border-[#1A1C23] shadow-sm relative overflow-hidden before:content-['CONFIDENTIAL'] before:absolute before:top-4 before:right-[-20px] before:rotate-45 before:bg-[#9E2A2B] before:text-white before:text-[10px] before:px-8 before:py-1",
+      "tech": "bg-[#1A1C23]/80 backdrop-blur-md border border-[#4A6C6F]/50 p-4 rounded-lg text-[#4A6C6F]"
+    },
+    "dialogue_box": {
+      "container": "fixed bottom-8 left-1/2 -translate-x-1/2 w-[90%] max-w-4xl bg-white/95 border-2 border-black p-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] z-50 flex gap-6 items-end",
+      "portrait": "w-32 h-32 -ml-10 -mb-10 border-2 border-black bg-gray-200 rounded-full overflow-hidden shrink-0",
+      "text": "font-serif text-lg md:text-xl leading-relaxed text-black"
+    }
+  },
+  "assets": {
+    "characters": {
+      "loid": "https://images.unsplash.com/photo-1618413712329-45c9ebbe8e53?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "yor": "https://images.unsplash.com/photo-1762446263896-ac93605b47d8?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "anya": "https://images.unsplash.com/photo-1761710560511-a50cd7aaf98a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "bond": "https://images.unsplash.com/photo-1763732397953-7866a2dd8289?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "backgrounds": {
+      "city": "https://images.unsplash.com/photo-1694429641314-bda3574ddad2?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "academy": "https://images.unsplash.com/photo-1751704623306-fefadee241a9?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "apartment": "https://images.unsplash.com/photo-1748769254656-2fce5292b95d?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "ui_elements": {
+      "gadget": "https://images.unsplash.com/photo-1739555115886-0740edce013a?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "radio": "https://images.unsplash.com/photo-1614901008373-530aa84dacbb?crop=entropy&cs=srgb&fm=jpg&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL DEPENDENCIES: `npm install framer-motion lucide-react clsx tailwind-merge`",
+    "2. FONT SETUP: Import 'Playfair Display' and 'Space Mono' from Google Fonts in index.css.",
+    "3. THEME LOGIC: Use the 'dossier' style (light/paper) for Story Mode and 'tech' style (dark/neon) for Free Roam/Spy Missions.",
+    "4. ANIMATION: Use Framer Motion for all page transitions. Implement a 'shutter' wipe effect for scene changes.",
+    "5. DIALOGUE: The dialogue box is the most important component. Make it feel like a manga panel coming to life.",
+    "6. MAP: Use a simple SVG map or a grid of locations. Do not try to build a full 3D open world. Use 'Point and Click' nodes on a beautiful background image."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds, use textures.",
+    "Always add data-testid to interactive elements.",
+    "Use 'sonner' for notifications.",
+    "Avoid generic 'Game UI' looks. Lean into the 1960s aesthetic."
+  ]
+}
